@@ -42,8 +42,5 @@
     <Reference Include="$(BIECacheFolder)\Il2CppJsonNet.dll" Private="false" />
     <Reference Remove="$(BepInEx)\interop\netstandard.dll" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Modules\ExtraDoorUnlocks\" />
-  </ItemGroup>
 
 </Project>

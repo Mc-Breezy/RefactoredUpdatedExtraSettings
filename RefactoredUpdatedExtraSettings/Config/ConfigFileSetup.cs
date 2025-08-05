@@ -80,7 +80,7 @@ namespace RefactoredUpdatedExtraSettings.ConfigFiles
                 }
 
                 if (levelInfo.InternalEnabled)
-                    AddEntryToDictionary(config);
+                    AddEntryToDictionary(config, levelInfo.LevelID);
             }
         }
 
@@ -107,7 +107,10 @@ namespace RefactoredUpdatedExtraSettings.ConfigFiles
             return validEntry;
         }
 
-        public abstract void AddEntryToDictionary(T validEntry);
+        public virtual void AddEntryToDictionary(T validEntry, uint levelID)
+        {
+            EnabledConfigs.Add(levelID, validEntry);
+        }
 
         public void LoadConfigFile() => Load();
     }

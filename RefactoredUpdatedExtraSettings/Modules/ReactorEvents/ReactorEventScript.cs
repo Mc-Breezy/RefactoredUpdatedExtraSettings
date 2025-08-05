@@ -36,7 +36,7 @@ namespace RefactoredUpdatedExtraSettings.Modules.ReactorEvents
         }
         private int _objectiveCompleted;
         private float _malfunctionTimer;
-        private bool _showTimer, _startMalfunction, _canChageLights, _canTriggerVerifyAction;
+        private bool _showTimer, _startMalfunction, _canChangeLights, _canTriggerVerifyAction;
 
         private bool TryGetCurrentReactorEvent(out ReactorEvent reactorEvent) 
         {
