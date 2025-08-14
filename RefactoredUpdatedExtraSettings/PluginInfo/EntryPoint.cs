@@ -62,7 +62,7 @@ namespace RefactoredUpdatedExtraSettings.PluginInfo
 
             CustomEnumsHandler.Inject();
             IL2CppClassRegister.Inject();
-            //JsonInjector.AddHandler(new EventDataHandler());
+            //JsonInjector.SetConverter(new EventTypeConverter());
             //JsonInjector.AddHandler(new ItemDataHandler());
 
             LoadConfigFiles();

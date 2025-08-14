@@ -12,7 +12,7 @@ namespace RefactoredUpdatedExtraSettings.ConfigFiles.Misc
 
         public SubReactorEventInfo() 
         {
-                        ZoneInfo = new ZoneIndex() 
+            ZoneInfo = new ZoneIndex() 
             {
                 Zone = eLocalZoneIndex.Zone_0,
                 Dimension = eDimensionIndex.Reality,
