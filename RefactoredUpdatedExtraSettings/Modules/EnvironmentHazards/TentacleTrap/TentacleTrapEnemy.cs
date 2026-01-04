@@ -45,6 +45,7 @@ namespace RefactoredUpdatedExtraSettings.Modules.EnvironmentHazards.TentacleTrap
             //_curvy.Attack(target.EyePosition);
             _curvy.Attack(target);
             _curvy.Sound.Post(EVENTS.DESERT_BOSS_TENTACLE_ATTACK);
+            _tentacleOutParticleSystem.Play(true);
             _cooldownTimer = Time.time + 30f;
             Logger.Debug("Tentacle is going out!");
         }
