@@ -28,13 +28,13 @@ namespace RefactoredUpdatedExtraSettings.Extensions
                     if (state.status != ePowerGeneratorStatus.Powered)
                         return;
 
-                    ValueTuple<LG_WardenObjective_Reactor, GeneralReactorEvent> tuple = ((LG_WardenObjective_Reactor, GeneralReactorEvent))GlobalLevelManager.GetRelatedObjects(core.m_serialNumber);
+                    (LG_WardenObjective_Reactor reactor, GeneralReactorEvent reactorEvent) tuple = ((LG_WardenObjective_Reactor, GeneralReactorEvent))GlobalLevelManager.GetRelatedObjects(core.m_serialNumber);
                     if (tuple.Equals(null))
                     {
                         Logger.Warning($"Connected information for {core.PublicName} and serial number: {core.m_serialNumber} was null");
                         return;
                     }
-                    tuple.Item1.SolveReactorEvent(tuple.Item2.EventsOnComplete);
+                    tuple.reactor.SolveReactorEvent(tuple.reactorEvent.EventsOnComplete);
                     Logger.Debug($"{core.PublicName} has been powered!");
                     break;
                 default:
